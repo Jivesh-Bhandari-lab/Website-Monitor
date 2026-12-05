@@ -18,7 +18,7 @@ A lightweight Python CLI tool to check website uptime and HTTP status codes usin
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com](https://github.com/Jivesh-Bhandari-lab/Website-Monitor
+   git clone https://github.com/Jivesh-Bhandari-lab/Website-Monitor
    cd Website-Monitor
    ```
 
