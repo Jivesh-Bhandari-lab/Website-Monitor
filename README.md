@@ -1,6 +1,3 @@
-# Website-Monitor
-A lightweight Python CLI tool to check website uptime and HTTP status codes using the requests library.
-
 # Website-Monitor 🌐
 
 A lightweight Python CLI tool to check website uptime and HTTP status codes using the `requests` library.
@@ -23,13 +20,18 @@ A lightweight Python CLI tool to check website uptime and HTTP status codes usin
    ```
 
 2. **Install the required library:**
-   ```bash
-   pip install requests
-   ```
+   * **On Kali Linux / Debian / Ubuntu:**
+     ```bash
+     sudo apt install python3-requests
+     ```
+   * **On Windows / macOS / Virtual Environments:**
+     ```bash
+     pip install requests
+     ```
 
 3. **Run the script:**
    ```bash
-   python monitor.py
+   python3 website_monitor.py
    ```
    *(Make sure to include `http://` or `https://` when entering the URL).*
 
